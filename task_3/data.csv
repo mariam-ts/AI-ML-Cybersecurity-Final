@@ -1,0 +1,15 @@
+text,label
+"Congratulations! You've won a free iPhone. Click here now",spam
+"Hey, are we still meeting tomorrow?",not_spam
+"Your bank account has been compromised, verify immediately",spam
+"Don't forget to submit your assignment today",not_spam
+"You won $10,000 lottery claim now",spam
+"Can you send me the meeting link?",not_spam
+"Urgent! Your account suspended, reset password",spam
+"Let's have dinner tonight",not_spam
+"Make money fast using this secret method",spam
+"Project status update: phase 2 completed",not_spam
+"Free gift card available now, click this link",spam
+"Please send the presentation slides",not_spam
+"Claim your free Netflix subscription now",spam
+"Meeting rescheduled to 3pm",not_spam
